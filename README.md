@@ -134,7 +134,9 @@ A curated list of the best open-source automated data lineage software, open lin
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global automated data lineage and active metadata management market is estimated at roughly **$1.5B–$2.5B** (part of the broader $10B+ data governance and observability ecosystem), growing rapidly at ~18–22% CAGR driven by cloud data warehouse adoption, AI/ML governance, and regulatory compliance. The sector is **moderately fragmented**: while enterprise incumbents (Collibra, Alation, IBM/Manta) and modern cloud-native leaders (Atlan, Monte Carlo) hold significant share, there is no winner-take-all monopoly, with specialized SQL parsers, open-source standards (OpenLineage, DataHub), and warehouse-native catalogs (Snowflake Horizon, Databricks Unity Catalog) competing across different stack layers.
 
 * [Palantir Data Lineage (Foundry)](https://palantir.com) - Enterprise data integration and ontology platform providing interactive, granular end-to-end data lineage, impact analysis, and transformation provenance across pipelines.
 
