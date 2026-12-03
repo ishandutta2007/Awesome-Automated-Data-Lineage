@@ -8,6 +8,7 @@
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Automated-Data-Lineage/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Automated-Data-Lineage/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Automated-Data-Lineage?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🧬 Awesome Automated Data Lineage
@@ -111,6 +112,16 @@ The global automated data lineage and active metadata management market is estim
 ## 🤝 Contributing
 
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a pull request to add new open-source data lineage tools, SQL parsers, or SaaS platforms.
+
+## ☕ Support
+
+Thank you for checking out **Awesome Automated Data Lineage**! If you found this repository helpful, please consider giving it a ⭐ **star**, **forking** it, or **sharing** it with your data engineering & governance community.
+
+If you'd like to support the ongoing curation and maintenance of this list, you can [buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007).
+
+## Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Automated-Data-Lineage&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Automated-Data-Lineage&type=date&legend=top-left)
 
 ## 📄 License
 
